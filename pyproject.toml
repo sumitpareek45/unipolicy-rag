@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unipolicy"
+version = "1.0.0"
+description = "UniPolicy - University of Kassel Policy Assistant using RAG"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=0.3.0",
+    "langchain-core>=0.3.0",
+    "langchain-text-splitters>=0.3.0",
+    "langchain-google-genai>=2.0.0",
+    "sentence-transformers>=3.0.0",
+    "langchain-chroma>=0.2.0",
+    "chromadb>=0.5.0",
+    "python-dotenv>=1.0.0",
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+unipolicy = "unipolicy.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

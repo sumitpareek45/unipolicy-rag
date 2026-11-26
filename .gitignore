@@ -1,0 +1,71 @@
+# Environment variables and API keys
+.env
+*.env
+!.env.example
+
+# Vector Database (ChromaDB)
+chroma_db/
+*.sqlite3
+
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python caches and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+nosetests.xml
+coverage.xml
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Large archives and local datasets
+*.zip
+*.tar.gz
+*.tgz
+data/*.jsonl
+data/*.jsonl.gz
+data/*.gz
+!data/.gitkeep

@@ -1,0 +1,24 @@
+# UniPolicy RAG - Dependencies
+
+# LangChain core framework
+langchain>=0.3.0
+langchain-core>=0.3.0
+
+# Text splitting
+langchain-text-splitters>=0.3.0
+
+# Google Gemini integration (chat model for answer generation)
+langchain-google-genai>=2.0.0
+
+# Local embeddings
+sentence-transformers>=3.0.0
+
+# ChromaDB vector database integration
+langchain-chroma>=0.2.0
+chromadb>=0.5.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=8.0.0
